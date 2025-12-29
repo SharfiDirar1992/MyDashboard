@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "clusterbar with table to data label redundency"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2e4024c9-b127-4a86-bed8-1d4b6dcbe3a1"
+  }
+}

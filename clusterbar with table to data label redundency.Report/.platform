@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "clusterbar with table to data label redundency"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fae3ed05-73c9-4130-84bf-a3e2f2870220"
+  }
+}
